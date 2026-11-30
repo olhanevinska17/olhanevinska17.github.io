@@ -1,22 +1,13 @@
 body {
-  margin: 0;
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 0 20px;
   font-family: Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.5;
   color: #222;
-  background: #f3f3f3;
+  background: white;
 }
-header { background: #68517b; color: white; }
-nav { max-width: 900px; margin: auto; padding: 20px; }
-.logo { font-size: 22px; margin-bottom: 12px; }
-.menu a { color: white; margin-right: 16px; }
-.user-profile { margin-top: 12px; }
-main { max-width: 860px; margin: 30px auto; padding: 20px; background: white; }
-h1 { font-size: 28px; }
-section { margin-top: 24px; }
-p { line-height: 1.6; }
-footer { padding: 20px; text-align: center; color: #555; }
-@media (max-width: 600px) {
-  main { margin: 15px; }
-  .menu a { display: inline-block; margin-bottom: 8px; }
-}
-.repo-link { margin-top: 28px; }
-.repo-link a { color: #24578c; }
+h1 { color: #405f36; }
+h2 { font-size: 22px; margin-top: 28px; }
+a { color: #365c8d; }
