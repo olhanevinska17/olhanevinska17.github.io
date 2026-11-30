@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #222;
+  background: #f3f3f3;
+}
+header { background: #68517b; color: white; }
+nav { max-width: 900px; margin: auto; padding: 20px; }
+.logo { font-size: 22px; margin-bottom: 12px; }
+.menu a { color: white; margin-right: 16px; }
+.user-profile { margin-top: 12px; }
+main { max-width: 860px; margin: 30px auto; padding: 20px; background: white; }
+h1 { font-size: 28px; }
+section { margin-top: 24px; }
+p { line-height: 1.6; }
+footer { padding: 20px; text-align: center; color: #555; }
+@media (max-width: 600px) {
+  main { margin: 15px; }
+  .menu a { display: inline-block; margin-bottom: 8px; }
+}
+.repo-link { margin-top: 28px; }
+.repo-link a { color: #24578c; }
